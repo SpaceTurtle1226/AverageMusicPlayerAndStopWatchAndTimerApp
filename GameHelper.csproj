@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+	<TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Ben</AssemblyName>
+    <RootNamespace>Ben</RootNamespace>
+    <Nullable>disable</Nullable>
+    <Platforms>x64;x86</Platforms>
+    <ApplicationIcon></ApplicationIcon>
+  </PropertyGroup>
+
+</Project>
